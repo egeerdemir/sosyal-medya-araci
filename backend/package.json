@@ -1,0 +1,17 @@
+{
+  "name": "postly-backend",
+  "type": "module",
+  "scripts": { "dev": "nodemon src/index.js", "start": "node src/index.js" },
+  "dependencies": {
+    "express": "^4.18.2",
+    "@supabase/supabase-js": "^2.39.0",
+    "@anthropic-ai/sdk": "^0.20.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "helmet": "^7.1.0",
+    "express-rate-limit": "^7.1.5",
+    "zod": "^3.22.4",
+    "stripe": "^14.0.0"
+  },
+  "devDependencies": { "nodemon": "^3.0.2" }
+}
